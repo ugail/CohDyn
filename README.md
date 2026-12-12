@@ -1,4 +1,4 @@
-# CohDyn: Relaxation Spectra of Finite-Shot Training Reveal Hardware Noise in Quantum Neural Networks
+# Relaxation Spectra of Finite-Shot Training Reveal Hardware Noise in Quantum Neural Networks
 
 *Ugail H, Howard N (2026) Relaxation spectra of finite-shot training reveal hardware noise in quantum neural networks. Under Review.*
 
